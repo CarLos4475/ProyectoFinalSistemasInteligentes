@@ -17,6 +17,7 @@ Para el proyecto de Sistemas Inteligentes analizamos 350 casos de prueba. Usamos
 ## Entrega
 
 - [Informe general](docs/INFORME_GENERAL_TOLERA.pdf)
+- [Evidencia de despliegue](docs/EVIDENCIA_DESPLIEGUE_TOLERA.pdf)
 
 ## Integrantes
 
