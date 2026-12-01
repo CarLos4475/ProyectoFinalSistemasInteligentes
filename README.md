@@ -16,8 +16,7 @@ Para el proyecto de Sistemas Inteligentes analizamos 350 casos de prueba. Usamos
 
 ## Entrega
 
-- [Documentación técnica](docs/DOCUMENTACION_TECNICA.pdf)
-- [Documentación de negocio](docs/DOCUMENTACION_NEGOCIO.pdf)
+- [Informe general con evidencia de despliegue](docs/INFORME_GENERAL_TOLERA.pdf)
 
 ## Integrantes
 

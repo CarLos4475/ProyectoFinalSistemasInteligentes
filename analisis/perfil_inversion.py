@@ -248,6 +248,13 @@ def analizar(path, formulario=None):
         conteos = Counter(caso[clave] for caso in casos)
         frecuencias[clave] = {etiqueta: conteos[codigo]
                               for codigo, etiqueta in preguntas[clave]["opciones"].items()}
+    cruces = {}
+    for variables in (("p1", "p4"), ("p4", "p9", "p10")):
+        conteos = Counter(tuple(caso[clave] for clave in variables) for caso in casos)
+        cruces["_".join(variables)] = [
+            dict(zip(variables, opciones), casos=cantidad)
+            for opciones, cantidad in sorted(conteos.items())
+        ]
     estado = Counter(estados)
     return {
         "archivo": path.name,
@@ -264,6 +271,7 @@ def analizar(path, formulario=None):
         ],
         "baremo": auditar_baremo(path, registros),
         "frecuencias": frecuencias,
+        "cruces_exploratorios": cruces,
         "reglas": {nombre: estado[nombre] for nombre in ESTADOS},
         "p9_sin_umbral": sum(caso["p9"] == "D" for caso in casos),
         "sensibilidad": {
